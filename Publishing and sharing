@@ -1,0 +1,120 @@
+-- Publishing & Sharing Reports in Power BI
+
+-- Q1. Explain why publishing and sharing reports is considered more important
+-- than just building dashboards in Power BI Desktop.
+-- Answer:
+-- Building dashboards in Power BI Desktop is only the development phase.
+-- Publishing and sharing allows stakeholders and decision-makers to access
+-- the reports online through Power BI Service.
+-- It enables collaboration, scheduled data refresh, real-time monitoring,
+-- and controlled data access across teams.
+-- Without publishing, the insights remain limited to the developer’s machine.
+
+-- Q2. Define Power BI Service and explain its role compared to Power BI Desktop.
+-- Answer:
+-- Power BI Desktop is used to create data models, build visualizations,
+-- and design reports locally.
+-- Power BI Service is the cloud platform used to publish, share,
+-- collaborate, and manage reports and dashboards online.
+-- In the reporting lifecycle:
+-- Desktop = Development environment.
+-- Service = Deployment and collaboration environment.
+
+-- Q3. What does publishing a report mean in Power BI?
+-- List two outcomes after a report is published.
+-- Answer:
+-- Publishing means uploading a Power BI report from Desktop to Power BI Service.
+-- Outcomes:
+-- 1. The report becomes accessible through the Power BI Service portal.
+-- 2. Users can share the report, create dashboards, and schedule data refresh.
+
+-- Q4. Steps to publish a report from Power BI Desktop to Power BI Service.
+-- Answer:
+-- 1. Open the report in Power BI Desktop.
+-- 2. Click the "Publish" button in the Home tab.
+-- 3. Sign in to your Power BI account.
+-- 4. Select the destination workspace.
+-- 5. Upload the report to Power BI Service.
+-- 6. Open Power BI Service to view and manage the published report.
+
+-- Q5. Differentiate between Report and Dashboard in Power BI.
+-- Answer:
+-- Report:
+-- A report consists of multiple pages of visualizations
+-- created using data models in Power BI Desktop.
+-- Reports allow detailed data exploration.
+--
+-- Dashboard:
+-- A dashboard is a single-page canvas in Power BI Service
+-- that displays pinned visuals from multiple reports.
+-- It provides a high-level overview of key metrics.
+
+-- Q6. Explain three sharing methods in Power BI Service.
+
+-- Direct Report Sharing:
+-- A report is shared directly with specific users.
+-- Use Case:
+-- Sharing a sales performance report with a small team.
+
+-- Workspace Access:
+-- Users are added to a workspace where reports and datasets are stored.
+-- Use Case:
+-- Data analysts collaborating on a shared project workspace.
+
+-- Power BI Apps:
+-- Reports and dashboards are packaged into an app
+-- and distributed to a large audience.
+-- Use Case:
+-- Sharing company-wide performance dashboards with all employees.
+
+-- Q7. Describe the four workspace roles in Power BI.
+-- Answer:
+
+-- Admin:
+-- Full control over workspace settings, users, and content.
+
+-- Member:
+-- Can edit, publish, and manage reports within the workspace.
+
+-- Contributor:
+-- Can create and edit reports but cannot manage workspace settings.
+
+-- Viewer:
+-- Can only view reports and dashboards without making changes.
+
+-- Access control is managed by assigning users specific roles
+-- depending on their responsibilities.
+
+-- Q8. Why are Power BI Apps more secure and scalable than direct sharing?
+-- Answer:
+-- Power BI Apps allow centralized management of reports and dashboards.
+-- Permissions can be controlled for large groups of users.
+-- Updates to reports automatically propagate to all app users.
+-- This reduces duplication, improves governance,
+-- and ensures consistent data access across the organization.
+
+-- Q9. Explain Row-Level Security (RLS) in Power BI.
+-- Answer:
+-- Row-Level Security restricts data visibility for specific users.
+-- It ensures that users only see the rows relevant to them.
+-- Example:
+-- A regional manager only sees sales data for their region.
+-- RLS rules are defined using roles and DAX filters
+-- and applied in Power BI Service.
+
+-- Q10. Risks of sharing reports without Apps, workspace roles, or RLS.
+-- Answer:
+
+-- Risk 1: Unauthorized Data Access
+-- Sensitive business data may be viewed by unintended users.
+
+-- Risk 2: Lack of Governance
+-- Reports may be duplicated or modified without proper control.
+
+-- Risk 3: Data Misinterpretation or Misuse
+-- Users may access incomplete or incorrect data views.
+
+-- Power BI Best Practices to prevent these issues:
+-- 1. Use workspace roles to control permissions.
+-- 2. Use Power BI Apps for secure distribution.
+-- 3. Implement Row-Level Security to restrict data visibility.
